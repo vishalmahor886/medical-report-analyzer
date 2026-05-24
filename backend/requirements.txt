@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+pytesseract
+pypdf
+python-dotenv
+numpy
+opencv-python
+
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+
+tensorflow
+routes
